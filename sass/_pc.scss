@@ -1,0 +1,955 @@
+@media (min-width: 769px) {
+
+    body {
+        display: flex;
+        justify-content: center;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    /* ====================
+    PC専用スタイル
+   ==================== */
+    .header {
+        position: relative;
+        padding: 20px 40px;
+        background-color: #fff8e1;
+
+        &__inner {
+            justify-content: space-between;
+        }
+    }
+
+    .hamburger-menu {
+        display: none;
+    }
+
+    .pc-nav {
+        display: block;
+
+    }
+
+    .main-visual {
+        background-image: url(../img/fv.jpg);
+        height: auto;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        padding: 50px 0;
+
+        &__background-image {
+            display: none;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #fff8e1;
+            z-index: -1;
+        }
+
+        &__inner {
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        &__text-box {
+            background-color: transparent;
+            padding: 0;
+            backdrop-filter: none;
+            box-shadow: none;
+            order: 1;
+
+            p {
+                font-size: 20px;
+                color: #333;
+                text-shadow: none;
+            }
+        }
+
+        &__logo-container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 10;
+            background-color: white;
+        }
+    }
+
+    .is-sp-visible {
+        display: none;
+    }
+
+    .is-pc-visible {
+        display: block;
+        position: absolute;
+        top: 50%;
+        left: 10%;
+        transform: translateY(-50%);
+
+        p {
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            margin: 0 10px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #556B2F;
+        }
+    }
+
+    .drawer-menu,
+    .overlay {
+        display: none;
+    }
+
+
+    /* ====================
+    about  PC専用スタイル
+   ==================== */
+    .section {
+        padding: 80px 40px;
+
+        &__inner {
+            display: flex;
+            align-items: flex-start;
+            gap: 50px;
+        }
+    }
+
+    .about {
+        &__visual-sp {}
+
+        &__images {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            img {
+                width: 100%;
+                border-radius: 10px;
+                filter: brightness(0.8);
+            }
+        }
+
+        &__visual-pc {
+            display: block;
+            font-size: 28px;
+            font-weight: bold;
+            color: #556B2F;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        &__text {
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+
+    .attempt {
+        .section__title {
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 50px;
+        }
+
+        &__items {
+            display: flex;
+            justify-content: space-between;
+            overflow-x: hidden;
+            padding: 0;
+            gap: 20px;
+        }
+
+        &__item {
+            flex: 1;
+            padding: 20px;
+        }
+    }
+
+
+
+
+
+
+  /* ====================
+    ヘッダー (SP)
+   ==================== */
+
+  .pc-nav {
+    display: none;
+  }
+
+
+  .hamburger-menu {
+    width: 48px;
+    height: 48px;
+    background-color: #FED966;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+
+    &__bar {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background-color: #4E301B;
+    }
+  }
+
+  /* ====================
+    main-visual (SP)
+   ==================== */
+
+  .main-visual {
+    position: relative;
+    display: flex;
+    height: 667px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #2f7627;
+
+
+    &__background-image {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 667px;
+      background-image: url(../img/fv_sp.jpg);
+      background-size: cover;
+      background-position: 50%;
+      z-index: -1;
+    }
+
+    &__text-list {
+      position: absolute;
+      top: 113px;
+      left: 0;
+      display: flex;
+      flex-direction: row-reverse;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 0 0 0 20px;
+      backdrop-filter: none;
+      font-size: 18px;
+      font-weight: bold;
+
+
+
+      .main-visual__text-item {
+        padding: 8px 0 8px;
+        background-color: #fff;
+
+
+
+        p {
+          margin: 0;
+          writing-mode: vertical-rl;
+          /* 縦書き、右から左へ */
+          text-orientation: upright;
+          /* 文字を正立させる */
+          letter-spacing: 0.46rem;
+          line-height: 2.4;
+
+        }
+
+
+      }
+
+
+
+
+    }
+  }
+
+
+
+
+
+
+  .is-sp-visible {
+    display: block;
+  }
+
+
+  /* ====================
+    drawer-menu  ドロワー (SP)
+   ==================== */
+
+
+  .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(5px);
+    z-index: 999;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+
+    &.is-active {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+
+
+
+  .drawer-menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 250px;
+    height: 100%;
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 1000;
+    padding: 40px 20px;
+
+    &.is-active {
+      transform: translateX(0);
+    }
+
+    .close-button {
+      position: absolute;
+      top: 15px;
+      right: 15px;
+      background: #f1c40f;
+      border: none;
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+      cursor: pointer;
+    }
+
+    .drawer-logo {
+      text-align: center;
+      margin-bottom: 30px;
+
+      img {
+        width: 120px;
+        height: auto;
+      }
+    }
+
+    .drawer-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+
+      li {
+        margin-bottom: 20px;
+      }
+
+      a {
+        text-decoration: none;
+        color: #333;
+        font-size: 16px;
+        font-weight: bold;
+        display: block;
+      }
+    }
+  }
+
+  /* ====================
+    SP専用スタイル
+   ==================== */
+
+
+  /* ====================
+    about アバウト　SP専用スタイル
+   ==================== */
+
+
+  .about {
+    background-color: #f5f9f4;
+
+    &__visual-sp {
+      position: relative;
+      width: 100%;
+      margin-bottom: 20px;
+
+      &__images {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+
+      }
+
+      .about-img__farmer {
+        border-radius: 150px;
+        max-width: 786px;
+        vertical-align: bottom;
+        height: auto;
+
+
+      }
+
+      .about-img__chef {
+        border-radius: 50px;
+        margin-top: 38px;
+        max-width: 393px;
+        vertical-align: bottom;
+        height: auto;
+
+      }
+
+
+      &__text {
+        position: absolute;
+        top: 50%;
+        left: 20px;
+        transform: translateY(-50%);
+        color: #2f7627;
+        font-size: 28px;
+        font-weight: 700;
+        line-height: 1.5;
+        letter-spacing: 0.1em;
+        writing-mode: vertical-rl;
+        text-orientation: upright;
+        padding: 10px;
+        background-color: rgba(255, 255, 255, 0.9);
+        box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+
+        p {
+          margin: 0;
+        }
+
+      }
+
+
+      &__visual-pc {
+        display: none; // SPではPC用のテキストを非表示にする
+      }
+
+    }
+
+    &__message {
+      background-color: rgba(255, 255, 255, .9);
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, .16);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 2.5;
+      padding: 20px;
+
+      .pc {
+        display: none;
+      }
+
+    }
+
+  }
+
+
+
+  /* ====================
+    SP専用スタイル  attempt
+   ==================== */
+  .attempt {
+    background-color: #f5f9f4;
+
+    .attempt__content container {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .section__title {
+      color: #556B2F;
+    }
+
+    &__list {
+      display: flex;
+      overflow-x: scroll;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 20px;
+      -webkit-overflow-scrolling: touch;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+
+    &__item {
+      position: relative;
+      flex-shrink: 0;
+      width: 264px;
+      height: 331px;
+      margin-right: 20px;
+      text-align: left;
+      scroll-snap-align: center;
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px 8px 0 0;
+      }
+
+      h3 {
+        font-size: 16px;
+        font-weight: bold;
+        color: #2f7627;
+        margin-top: 16px;
+        padding: 0 16px;
+      }
+
+      p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.5;
+        margin: 16px 0 10px;
+        padding: 0 17px;
+      }
+    }
+
+
+    &__icon {
+      position: absolute;
+      bottom: -15px;
+      right: -5px;
+      width: 40px;
+      height: auto;
+
+      img {
+        width: 100%;
+        height: auto;
+      }
+    }
+  }
+
+  /* ====================
+    SP専用スタイル　infomation　お知らせ
+   ==================== */
+
+  .infomation {
+    background-color: #fff;
+
+    &__item {
+      border-bottom: 1px solid #c6c6c6;
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+
+      &:first-child {
+        border-top: 1px solid #c6c6c6;
+        ;
+      }
+    }
+
+    &__date {
+      font-size: 13px;
+      font-weight: 400;
+      margin-bottom: 5px;
+      flex-shrink: 0;
+    }
+
+    &__text {
+      font-size: 16px;
+      font-weight: 400;
+      flex-grow: 1;
+      padding-left: 50px;
+    }
+  }
+
+  /* ====================
+    SP専用スタイル　faq　よくあるご質問
+   ==================== */
+
+  .faq {
+    background-color: #f5f9f4;
+    position: relative;
+
+
+    .faq__decoration-img {
+      position: absolute;
+      top: -58px;
+      right: 20px;
+
+      img {
+        width: 150px;
+        border: 5px solid #fff;
+        transform: rotate(5deg);
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+
+      }
+    }
+
+
+    &__item {
+      margin-bottom: 20px;
+      background-color: #fff;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+      cursor: pointer;
+    }
+
+    &__question {
+      display: flex;
+      align-items: center;
+      padding: 12px 39px;
+      margin: 0;
+      font-weight: bold;
+      position: relative;
+    }
+
+
+      .faq__img-question {
+        position: absolute;
+        top: 50%;
+        right: 14px;
+        translate: (0, -50%);
+        width: 16px;
+        height: 10px;
+        transition: 0.5s;
+        cursor: pointer;
+      }
+
+
+
+/* `.is-open`クラスが追加されたときに画像を回転させる */
+.faq__item.is-open .faq__img-question {
+  transform: translateY(-50%) rotate(180deg);
+}
+    
+
+    &__icon {
+      font-size: 18px;
+      font-weight: 700;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      padding-right: 15px;
+    }
+
+    &__answer {
+      display: none;
+      padding: 0 20px 20px;
+      font-weight: normal;
+      color: #333;
+    }
+/* `.is-open`クラスが`.faq__item`に追加されたときに回答を表示する */
+.faq__item.is-open .faq__answer {
+  display: block;
+}
+
+
+  }
+
+
+
+  /* ====================
+    SP専用スタイル　　access アクセス
+   ==================== */
+
+  .access {
+    position: relative;
+
+    .access__decoration-img {
+      position: absolute;
+      top: -58px;
+      left: 20px;
+
+      img {
+        width: 150px;
+        border: 5px solid #fff;
+        transform: rotate(-5deg);
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+
+      }
+    }
+
+    &__table {
+      width: 100%;
+      margin-top: 100px;
+
+    }
+
+    &__table tr {
+      border-bottom: 1px solid #c6c6c6;
+    }
+
+    &__table th,
+    &__table td {
+      font-size: 16px;
+      font-weight: 700;
+      padding: 15px 0;
+    }
+
+    &__map {
+      position: relative;
+      width: 100%;
+      height: 0;
+      padding-bottom: 75%;
+      margin-top: 40px;
+    }
+
+    iframe {}
+
+
+  }
+
+
+
+
+  /* ====================
+    SP専用スタイル　　contact お問い合わせ
+   ==================== */
+
+
+  .contact {
+    background-color: #f8f6d9;
+    position: relative;
+
+    .contact__decoration-img {
+      position: absolute;
+      top: -58px;
+      right: 20px;
+
+
+      img {
+        width: 150px;
+        border: 5px solid #fff;
+        transform: rotate(5deg);
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.16);
+
+      }
+    }
+
+    &__message {
+      text-align: center;
+      margin-top: 67px;
+
+      p {
+        font-size: 16px;
+        font-weight: 400;
+
+      }
+    }
+
+    &__form-container {
+      min-width: 740px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.16);
+      background-color: #fff;
+      padding: 37px 24px 43px;
+      margin-top: 53px;
+    }
+
+    &__form-title {
+      text-align: center;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+
+      label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 10px;
+
+      }
+
+      .required {
+        margin-left: 18px;
+        border-radius: 10px;
+        width: 50px;
+        height: 30px;
+        font-size: 14px;
+        font-weight: 700;
+        background-color: #f5f9f4;
+        text-align: center;
+        line-height: 30px;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="tel"] {
+        width: 100%;
+        padding: 0 10px;
+        background-color: #efeae6;
+        border-radius: 5px;
+        height: 40px;
+        border: none;
+      }
+
+      textarea {
+        width: 100%;
+        height: 175px;
+        padding: 0 10px;
+        background-color: #efeae6;
+        border-radius: 5px;
+        border: none;
+        resize: vertical;
+      }
+
+      &__radio {
+        .radio-list {
+          display: flex;
+          list-style: none;
+          padding: 0;
+          margin: 0;
+          gap: 20px;
+        }
+      }
+    }
+
+    .form-submit {
+      text-align: center;
+      margin-top: 42px;
+    }
+
+    .button--submit {
+      display: block;
+      width: 243px;
+      height: 46px;
+      background-color: #2f7627;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      border: none;
+      border-radius: 10px;
+      transition: opacity 0.5s;
+      margin: 42px auto 0;
+
+      &:hover {}
+
+
+    }
+
+
+  }
+
+  /* ====================
+    SP専用スタイル footer フッター
+   ==================== */
+
+  .footer {
+    position: relative;
+    background-color: #fff;
+    overflow: hidden;
+    text-align: center;
+
+    .footer__container {
+      padding: 24px 20px 97px;
+    }
+
+    &__decoration-left {
+      position: absolute;
+      bottom: 55px;
+      left: 0;
+      height: auto;
+
+
+      img {
+        width: 161px;
+
+      }
+
+    }
+
+    &__decoration-right {
+      position: absolute;
+      bottom: 55px;
+      right: 0;
+      height: auto;
+
+      img {
+        width: 210px;
+
+      }
+    }
+
+    &__logo {
+      margin: 50px 0 60px;
+
+      img {
+        width: 250px;
+        height: auto;
+      }
+    }
+
+    .footer__nav {
+      margin: 20px 100px 0;
+    }
+
+    &__nav-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+
+      li {
+        margin-bottom: 10px;
+
+        a {
+          font-size: 16px;
+          font-weight: 700;
+          text-decoration: none;
+        }
+      }
+    }
+
+    &__copyright {
+      font-size: 12px;
+      font-weight: 400;
+      height: 60px;
+      line-height: 60px;
+      background-color: #d9d9d9;
+    }
+
+
+
+
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+
+
+}

@@ -1,0 +1,56 @@
+
+
+/* ====================
+    ヘッダー
+   ==================== */
+
+   /*
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  box-sizing: border-box;
+
+  &__inner {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+*/
+
+/* ====================
+    メインビジュアル
+   ==================== */
+.main-visual {
+  position: relative;
+  width: 100%;
+  text-align: center;
+
+}
+
+.is-sp-visible {
+  display: none;
+}
+
+/* ====================
+    当プロジェクトについて
+   ==================== */
+
+.about {
+  p {
+    
+  }
+
+}
+
+/* ====================
+    共通スタイル  infomation お知らせ
+   ==================== */
+
+.information {
+}
